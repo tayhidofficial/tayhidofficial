@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:006A4E,50:00A36C,100:004D38&height=260&section=header&text=Md%20Tayhid%20Hasan&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Developer%20%C2%B7%20Bridging%20Botany%20with%20Computer%20Science%20%26%20Technology&descAlignY=56&descSize=18&animation=fadeIn" width="100%" alt="Md Tayhid Hasan"/>
 
-<img src="https://avatars.githubusercontent.com/u/219282880?v=4" width="150" alt="Md Tayhid Hasan"/>
-
 ### Md Tayhid Hasan · @tayhidofficial
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2600&pause=900&color=006A4E&center=true&vCenter=true&width=780&lines=Student+developer+from+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9;Botany+%2B+Computer+Science+%26+Technology;GIS+%C2%B7+Open-source+%C2%B7+Research;Building+apps+people+actually+use" alt="Typing intro"/>
@@ -11,7 +9,7 @@
 <br/>
 
 <a href="https://tayhidofficial.github.io/"><img src="https://cdn.simpleicons.org/googlechrome/006A4E" width="34" alt="Portfolio"/></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/tayhidofficial"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="34" alt="LinkedIn"/></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/tayhidofficial"><img src="https://skillicons.dev/icons?i=linkedin" width="34" alt="LinkedIn"/></a>&nbsp;&nbsp;
 <a href="https://orcid.org/0009-0000-3300-8736"><img src="https://cdn.simpleicons.org/orcid/A6CE39" width="34" alt="ORCID"/></a>&nbsp;&nbsp;
 <a href="https://www.youtube.com/@tayhidofficial"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="34" alt="YouTube"/></a>&nbsp;&nbsp;
 <a href="https://www.facebook.com/tayhidofficial"><img src="https://cdn.simpleicons.org/facebook/1877F2" width="34" alt="Facebook"/></a>&nbsp;&nbsp;
@@ -39,31 +37,6 @@ real releases.
 | 🌿 Botany | 💻 Computer Science | 🗺️ GIS & Maps | 🔬 Research | 🌍 Open Source |
 |:---:|:---:|:---:|:---:|:---:|
 
----
-
-## 🚀 Featured projects
-
-<div align="center">
-
-<a href="https://github.com/tayhidofficial/campus-flora-explorer">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=tayhidofficial&repo=campus-flora-explorer&theme=default&hide_border=true&title_color=006A4E&icon_color=006A4E" alt="Campus Flora Explorer"/></a>
-<a href="https://github.com/tayhidofficial/gps-camera-pro">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=tayhidofficial&repo=gps-camera-pro&theme=default&hide_border=true&title_color=006A4E&icon_color=006A4E" alt="GPS Camera Pro"/></a>
-
-<a href="https://github.com/tayhidofficial/infinite-clone">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=tayhidofficial&repo=infinite-clone&theme=default&hide_border=true&title_color=006A4E&icon_color=006A4E" alt="Infinite Clone"/></a>
-<a href="https://github.com/tayhidofficial/blog-post-automation-showcase">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=tayhidofficial&repo=blog-post-automation-showcase&theme=default&hide_border=true&title_color=006A4E&icon_color=006A4E" alt="Blog Post Automation"/></a>
-
-</div>
-
-| Project | What it is | Live |
-|---|---|---|
-| 🌿 **Campus Flora Explorer** | Flora exploration map of Government Edward College, Pabna — verified plant data on a navigable campus map | [Landing](https://tayhidofficial.github.io/campus-flora-explorer/) |
-| 📷 **GPS Camera Pro** | Open-source GPS camera — location stamp, satellite mini-map, EXIF, KML export. Free, no ads | [Landing](https://tayhidofficial.github.io/gps-camera-pro/) |
-| ♾️ **Infinite Clone** | Android app cloner — unlimited clones, fully separate data, app lock, hide, freeze | [Landing](https://tayhidofficial.github.io/infinite-clone/) |
-| 🤖 **Blog Post Automation** | Hands-free automatic blogging — trend, writing, photos, audit, publishing, indexing | [Showcase](https://tayhidofficial.github.io/blog-post-automation-showcase/) · [Demo: LiveTrendInfo](https://livetrendinfo.blogspot.com) |
-| 🌐 **Portfolio** | Personal website — projects, research and contact | [tayhidofficial.github.io](https://tayhidofficial.github.io/) |
 
 ---
 
@@ -106,7 +79,7 @@ real releases.
 <div align="center">
 
 <a href="https://tayhidofficial.github.io/"><img src="https://cdn.simpleicons.org/googlechrome/006A4E" width="34" alt="Portfolio"/></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/tayhidofficial"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="34" alt="LinkedIn"/></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/tayhidofficial"><img src="https://skillicons.dev/icons?i=linkedin" width="34" alt="LinkedIn"/></a>&nbsp;&nbsp;
 <a href="https://orcid.org/0009-0000-3300-8736"><img src="https://cdn.simpleicons.org/orcid/A6CE39" width="34" alt="ORCID"/></a>&nbsp;&nbsp;
 <a href="https://www.youtube.com/@tayhidofficial"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="34" alt="YouTube"/></a>&nbsp;&nbsp;
 <a href="https://www.facebook.com/tayhidofficial"><img src="https://cdn.simpleicons.org/facebook/1877F2" width="34" alt="Facebook"/></a>&nbsp;&nbsp;
