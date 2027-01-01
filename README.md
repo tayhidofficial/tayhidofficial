@@ -65,8 +65,6 @@ real releases.
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=tayhidofficial&show_icons=true&theme=default&hide_border=true&title_color=006A4E&icon_color=006A4E&include_all_commits=true" alt="GitHub stats"/>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=tayhidofficial&layout=compact&hide_border=true&title_color=006A4E" alt="Top languages"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=tayhidofficial&theme=default&hide_border=true&ring=006A4E&fire=006A4E&currStreakLabel=006A4E" alt="GitHub streak"/>
 
