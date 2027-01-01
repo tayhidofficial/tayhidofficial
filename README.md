@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:006A4E,50:00A36C,100:004D38&height=260&section=header&text=Md%20Tayhid%20Hasan&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Developer%20%C2%B7%20Bridging%20Botany%20with%20Computer%20Science%20%26%20Technology&descAlignY=56&descSize=18&animation=fadeIn" width="100%" alt="Md Tayhid Hasan"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:006A4E,50:00A36C,100:004D38&height=260&section=header&text=Md%20Tayhid%20Hasan&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Developer%20%C2%B7%20Bridging%20Botany%20with%20Computer%20Science%20and%20Technology&descAlignY=56&descSize=18&animation=fadeIn" width="100%" alt="Md Tayhid Hasan"/>
 
 <img src="https://raw.githubusercontent.com/tayhidofficial/tayhidofficial/main/hologram.png" width="220" alt="Md Tayhid Hasan hologram"/>
 
