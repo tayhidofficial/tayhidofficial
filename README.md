@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:006A4E,50:00A36C,100:004D38&height=260&section=header&text=Md%20Tayhid%20Hasan&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Developer%20%C2%B7%20Bridging%20Botany%20with%20Computer%20Science%20%26%20Technology&descAlignY=56&descSize=18&animation=fadeIn" width="100%" alt="Md Tayhid Hasan"/>
 
+<img src="https://raw.githubusercontent.com/tayhidofficial/tayhidofficial/main/hologram.png" width="220" alt="Md Tayhid Hasan hologram"/>
+
 ### Md Tayhid Hasan · @tayhidofficial
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2600&pause=900&color=006A4E&center=true&vCenter=true&width=780&lines=Student+developer+from+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9;Botany+%2B+Computer+Science+%26+Technology;GIS+%C2%B7+Open-source+%C2%B7+Research;Building+apps+people+actually+use" alt="Typing intro"/>
@@ -63,8 +65,8 @@ real releases.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=tayhidofficial&show_icons=true&theme=default&hide_border=true&title_color=006A4E&icon_color=006A4E&include_all_commits=true" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tayhidofficial&layout=compact&hide_border=true&title_color=006A4E" alt="Top languages"/>
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=tayhidofficial&show_icons=true&theme=default&hide_border=true&title_color=006A4E&icon_color=006A4E&include_all_commits=true" alt="GitHub stats"/>
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=tayhidofficial&layout=compact&hide_border=true&title_color=006A4E" alt="Top languages"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=tayhidofficial&theme=default&hide_border=true&ring=006A4E&fire=006A4E&currStreakLabel=006A4E" alt="GitHub streak"/>
 
