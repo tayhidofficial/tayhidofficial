@@ -10,12 +10,13 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-tayhidofficial.github.io-006A4E?style=for-the-badge&logo=githubpages&logoColor=white)](https://tayhidofficial.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%40tayhidofficial-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tayhidofficial)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--3300--8736-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0000-3300-8736)
-[![YouTube](https://img.shields.io/badge/YouTube-%40tayhidofficial-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@tayhidofficial)
-[![Facebook](https://img.shields.io/badge/Facebook-%40tayhidofficial-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/tayhidofficial)
-[![Instagram](https://img.shields.io/badge/Instagram-%40tayhidofficial-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/tayhidofficial)
+<a href="https://tayhidofficial.github.io/"><img src="https://cdn.simpleicons.org/googlechrome/006A4E" width="34" alt="Portfolio"/></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/tayhidofficial"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="34" alt="LinkedIn"/></a>&nbsp;&nbsp;
+<a href="https://orcid.org/0009-0000-3300-8736"><img src="https://cdn.simpleicons.org/orcid/A6CE39" width="34" alt="ORCID"/></a>&nbsp;&nbsp;
+<a href="https://www.youtube.com/@tayhidofficial"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="34" alt="YouTube"/></a>&nbsp;&nbsp;
+<a href="https://www.facebook.com/tayhidofficial"><img src="https://cdn.simpleicons.org/facebook/1877F2" width="34" alt="Facebook"/></a>&nbsp;&nbsp;
+<a href="https://www.instagram.com/tayhidofficial"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="34" alt="Instagram"/></a>&nbsp;&nbsp;
+<a href="https://github.com/tayhidofficial"><img src="https://cdn.simpleicons.org/github/181717" width="34" alt="GitHub"/></a>
 
 📍 Ishwardi, Pabna, Bangladesh · 🎓 National University of Bangladesh
 
@@ -104,12 +105,13 @@ real releases.
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-006A4E?style=for-the-badge)](https://tayhidofficial.github.io/)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tayhidofficial)
-[![ORCID](https://img.shields.io/badge/🔬_ORCID-A6CE39?style=for-the-badge)](https://orcid.org/0009-0000-3300-8736)
-[![YouTube](https://img.shields.io/badge/▶️_YouTube-FF0000?style=for-the-badge)](https://www.youtube.com/@tayhidofficial)
-[![Facebook](https://img.shields.io/badge/📘_Facebook-1877F2?style=for-the-badge)](https://www.facebook.com/tayhidofficial)
-[![Instagram](https://img.shields.io/badge/📸_Instagram-E4405F?style=for-the-badge)](https://www.instagram.com/tayhidofficial)
+<a href="https://tayhidofficial.github.io/"><img src="https://cdn.simpleicons.org/googlechrome/006A4E" width="34" alt="Portfolio"/></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/tayhidofficial"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="34" alt="LinkedIn"/></a>&nbsp;&nbsp;
+<a href="https://orcid.org/0009-0000-3300-8736"><img src="https://cdn.simpleicons.org/orcid/A6CE39" width="34" alt="ORCID"/></a>&nbsp;&nbsp;
+<a href="https://www.youtube.com/@tayhidofficial"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="34" alt="YouTube"/></a>&nbsp;&nbsp;
+<a href="https://www.facebook.com/tayhidofficial"><img src="https://cdn.simpleicons.org/facebook/1877F2" width="34" alt="Facebook"/></a>&nbsp;&nbsp;
+<a href="https://www.instagram.com/tayhidofficial"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="34" alt="Instagram"/></a>&nbsp;&nbsp;
+<a href="https://github.com/tayhidofficial"><img src="https://cdn.simpleicons.org/github/181717" width="34" alt="GitHub"/></a>
 
 **@tayhidofficial** everywhere
 
