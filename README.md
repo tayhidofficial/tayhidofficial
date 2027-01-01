@@ -4,8 +4,6 @@
 
 <img src="https://raw.githubusercontent.com/tayhidofficial/tayhidofficial/main/hologram.png" width="220" alt="Md Tayhid Hasan hologram"/>
 
-### Md Tayhid Hasan · @tayhidofficial
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2600&pause=900&color=006A4E&center=true&vCenter=true&width=780&lines=Student+developer+from+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9;Botany+%2B+Computer+Science+%26+Technology;GIS+%C2%B7+Open-source+%C2%B7+Research;Building+apps+people+actually+use" alt="Typing intro"/>
 
 <br/>
